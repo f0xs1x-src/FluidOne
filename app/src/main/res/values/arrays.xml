@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="xposed_scope">
+        <!-- Include FluidOne's own settings process so it can verify real LSPosed injection. -->
+        <item>io.github.f0xs1x.fluidone</item>
+        <item>com.sec.android.app.launcher</item>
+        <item>com.android.systemui</item>
+    </array>
+</resources>
